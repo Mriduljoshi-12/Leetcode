@@ -34,6 +34,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3046-split-the-array](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3046-split-the-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -41,6 +42,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -50,6 +52,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 ## Simulation
 |  |
 | ------- |
@@ -67,4 +70,12 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+## Greedy
+|  |
+| ------- |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
+## Game Theory
+|  |
+| ------- |
+| [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 <!---LeetCode Topics End-->
