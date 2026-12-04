@@ -76,6 +76,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -84,4 +85,8 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
