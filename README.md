@@ -75,6 +75,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0020-valid-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
@@ -89,4 +90,12 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
