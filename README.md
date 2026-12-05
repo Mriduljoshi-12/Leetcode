@@ -35,6 +35,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0682-baseball-game](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0682-baseball-game) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/Mriduljoshi-12/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -60,6 +61,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0682-baseball-game) |
 | [2180-count-integers-with-even-digit-sum](https://github.com/Mriduljoshi-12/Leetcode/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3360-stone-removal-game](https://github.com/Mriduljoshi-12/Leetcode/tree/master/3360-stone-removal-game) |
 ## Hash Table
@@ -94,6 +96,7 @@ Hi, I'm Mridul 👋<br><br>🎓 B.Tech CSE — AI & Data Science student<br>💻
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/Mriduljoshi-12/Leetcode/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
