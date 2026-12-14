@@ -12,7 +12,7 @@ class Solution {
             if(st.isEmpty()){
                 return false;
             } 
-            if(ch==')' && st.peek()!='('){
+            else if(ch==')' && st.peek()!='('){
                return false; 
             }
             else if(ch==']' && st.peek()!='['){
